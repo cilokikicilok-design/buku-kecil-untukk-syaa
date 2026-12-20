@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120626">
+<title>Buku Kecil Kita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Italianno&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Halaman pembuka -->
+<div id="intro">
+ <i class="leaf" style="left:-14vmin;top:-10vmin;--r:25deg"></i><i class="leaf" style="right:-16vmin;bottom:-12vmin;--r:-150deg"></i>
+ <div class="ring"><canvas id="wreath" width="640" height="640"></canvas></div>
+ <button id="go">Mulai</button><p class="sub">Ketuk untuk membuka</p>
+</div>
+
+<!-- Transisi bunga mekar 3D -->
+<canvas id="garden"></canvas>
+
+<!-- Buku -->
+<main id="app">
+ <canvas id="fx"></canvas>
+ <header class="to">untuk <span id="who"></span> ♡</header>
+ <div class="book" id="book"></div>
+ <div class="bar">
+  <div class="nav">
+   <button id="prev" aria-label="Halaman sebelumnya"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+   <div id="dots"></div>
+   <button id="next" aria-label="Halaman berikutnya"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <button class="snd" id="snd" aria-label="Putar atau jeda lagu">
+   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="#fff"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>
+  </button>
+ </div>
+</main>
+<div id="toast"></div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
